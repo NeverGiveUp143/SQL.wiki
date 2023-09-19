@@ -1,3 +1,5 @@
+# Database Commands
+
 Create Database command
 
 Create database database-Name 
@@ -33,4 +35,9 @@ before executing the command
 ![image](https://github.com/NeverGiveUp143/SQL/assets/112794374/1cd99861-455c-421e-b6bf-b051164a0baf)
 
 After executing the command
+
+# Table Commands
+
+
+
 
