@@ -30,14 +30,42 @@ ex : drop database practice1
 
 before executing the command
 
-![image](https://github.com/NeverGiveUp143/SQL/assets/112794374/9a2e491e-f29f-4f2f-9799-199d7d02a092)
-
 ![image](https://github.com/NeverGiveUp143/SQL/assets/112794374/1cd99861-455c-421e-b6bf-b051164a0baf)
 
 After executing the command
 
+![image](https://github.com/NeverGiveUp143/SQL/assets/112794374/9a2e491e-f29f-4f2f-9799-199d7d02a092)
+
 # Table Commands
 
+create table command
 
+![image](https://github.com/NeverGiveUp143/SQL/assets/112794374/0a4768bb-3f15-49d6-96e0-df9a9c9e63ca)
+
+ex: 
+CREATE TABLE employee 
+( 
+    empid INT, 
+    ename  VARCHAR(max), 
+    salary DECIMAL(6, 2) 
+) 
+
+![image](https://github.com/NeverGiveUp143/SQL/assets/112794374/62c1051a-794c-4c5f-9162-ee3b45dc4cb9)
+
+create table from the existing table command and copy no data 
+
+select * into new-table-name from existing-table-name where id_column = 0
+
+Ex: select * into employee_copy from employee where empid = 0
+
+![image](https://github.com/NeverGiveUp143/SQL/assets/112794374/a01cbded-7b5f-433e-8cb8-ec0c70e6c74c)
+
+create table from the existing table command and copy data 
+
+select * into new-table-name from existing-table-name
+
+Ex: select * into employee_copy from employee 
+
+![image](https://github.com/NeverGiveUp143/SQL/assets/112794374/52078b5f-5137-4fe6-bb2e-70c9bb5be46c)
 
 
