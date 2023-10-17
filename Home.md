@@ -7,5 +7,6 @@ SQL functions fit into five broad categories:
 1. Data definition language (DDL) deals with database schemas and descriptions. It includes different commands like create, alter, drop, truncate, comment, rename, etc.
 2. Data Manipulation Language (DML) deals with data manipulation. It includes different commands like select, insert, update, delete, merge, etc.
 3. Data Control Language (DCL) deals with the rights and permissions of the database system. It includes commands like grant and revoke.
-4.TCL (3 commands- commit, rollback, savepoint)
-5.DCL (2 commands- Grant, Revoke).
+4.TCL (3 commands- commit, rollback, savepoint) stands for Transaction Control Languages. These commands are used for maintaining consistency of the database and for the management of transactions made by the DML commands.
+5.DCL (2 commands- Grant, Revoke)stands for Data Control Language in Structured Query Language (SQL).DCL command is a statement that is used to perform the work related to the rights, permissions, and other control of the database system.
+
