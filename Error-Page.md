@@ -16,7 +16,7 @@ and below is the table schema
 as I exceeded the Precision to insert the value for salary column 
 
 ### Solution
-1.if you entered wrong data for the salary column you can update the SQL query to based on Precision
+1.if you entered wrong data for the salary column you can update the SQL query based on Precision
 
 Updated SQL Query : insert into employee values (2, 'Ashura', 30000000).
 
