@@ -32,3 +32,4 @@ schema after alter command
 
 now the run query insert into employee values (2, 'Ashura', 30000000000000) and query executes successfully.
 
+this error also occurs when you try to alter the column size with the below command
