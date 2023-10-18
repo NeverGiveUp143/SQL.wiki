@@ -4,7 +4,8 @@
 
 ![image](https://github.com/NeverGiveUp143/SQL/assets/112794374/076925d1-9b69-4f4c-9250-64af73776665)
 
-### Error Cause : 
+**Error Cause**:
+
 this type of error occurred for me as I am trying to insert the value to the table 'employee' with the below query
 
 SQL Query : insert into employee values (2, 'Ashura', 30000000000000)
@@ -15,7 +16,8 @@ and below is the table schema
 
 as I exceeded the Precision to insert the value for salary column 
 
-### Solution
+**Solution**
+
 1.if you entered wrong data for the salary column you can update the SQL query based on Precision
 
 Updated SQL Query : insert into employee values (2, 'Ashura', 30000000).
