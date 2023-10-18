@@ -23,3 +23,31 @@ In SQL Server Data Types are the attribute that specifies what types of data ent
 
 ### Integer Data Types in SQL Server:
 ![image](https://github.com/NeverGiveUp143/SQL/assets/112794374/a27a09c6-dc61-4583-a3e0-3f7917246dc7)
+
+### Decimal Data Types in SQL Server:
+These data types are allowed decimal point values only. The Decimal Data Type contains two types those are.
+1. Decimal (P, S)
+2. Numeric (P, S)
+But both are the same. Here P represents precision and S represents Scale and the default value of the Decimal data type is Decimal (18, 0) and also for Numeric (18, 0).
+
+### Precision (P):
+The Precision is nothing but the maximum number of digits that we can store both to the left side and right side of the decimal point. Precision should have a value from 1 to 38. That is the minimum value is 1 and the maximum value is 38. The default value of precision is 18.
+
+Example: 285.21 here the precision is 5
+
+### Scale (S):
+The scale is nothing but it just indicates the maximum number of decimal digits that we can store to the right of the decimal point. The scale must have a value from 0 through p (i.e. precision). We can specify the scale only if the precision is specified. The default scale is 0.
+
+Example: 786.321 Here the scale is 3 as we have three digits that are present at the right side of the decimal point.
+
+### Price Decimal(6,2) 
+Here the Precision is 6 so we can store a maximum of 6 digits. The scale is 2 so we can store a maximum of 2 digits at the right side of the decimal points. Please have a look at the below table where you will see which values are accepted and which are rejected.
+
+![image](https://github.com/NeverGiveUp143/SQL/assets/112794374/ac468160-0608-4e00-926d-0ce312dc2988)
+
+### Decimal Data Type Size in SQL Server:
+
+![image](https://github.com/NeverGiveUp143/SQL/assets/112794374/ad5f7a93-6a28-49ef-b1a5-d880088420e9)
+
+
+
