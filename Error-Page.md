@@ -22,7 +22,7 @@ as I exceeded the Precision to insert the value for salary column
 
 Updated SQL Query : insert into employee values (2, 'Ashura', 30000000).
 
-2.you can alter command in SQL to increase the precision for the salary column.
+2.you can use alter command in SQL to increase the precision for the salary column.
 
 Alter SQL Query : ALTER TABLE employee ALTER COLUMN salary decimal(16,2)
 
@@ -33,3 +33,23 @@ schema after alter command
 now the run query insert into employee values (2, 'Ashura', 30000000000000) and query executes successfully.
 
 this error also occurs when you try to alter the column size with the below command
+
+Alter SQL Query : ALTER TABLE employee ALTER COLUMN salary decimal(10,2)
+
+**Cause** :
+Here you can see we have values that exceeds the precision defined in the above alter command
+
+![image](https://github.com/NeverGiveUp143/SQL/assets/112794374/650836ae-1500-4538-bc14-1004e2624f0f)
+
+**Solution** :
+1.you can use UPDATE statement in SQL query to update the column values 
+
+update SQL query : UPDATE employee SET salary = 30000 WHERE empid in (2,3);
+
+2.you can delete the two rows with DELETE statement
+
+delete SQL query : DELETE FROM employee WHERE empid in (2,3)
+
+now you can run the alter command to resize the salary column and it updates successfully
+
+![image](https://github.com/NeverGiveUp143/SQL/assets/112794374/f9f90b85-e3cc-402c-9fcb-0e5b45cb09d1))
