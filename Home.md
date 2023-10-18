@@ -49,5 +49,6 @@ Here the Precision is 6 so we can store a maximum of 6 digits. The scale is 2 so
 
 ![image](https://github.com/NeverGiveUp143/SQL/assets/112794374/ad5f7a93-6a28-49ef-b1a5-d880088420e9)
 
-
+Common Error : 
+link : https://github.com/NeverGiveUp143/SQL/wiki/Error-Page
 
