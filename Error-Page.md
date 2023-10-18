@@ -4,6 +4,8 @@
 
 ![image](https://github.com/NeverGiveUp143/SQL/assets/112794374/076925d1-9b69-4f4c-9250-64af73776665)
 
+**Scenario 1**
+
 **Error Cause**:
 
 this type of error occurred for me as I am trying to insert the value to the table 'employee' with the below query
@@ -36,12 +38,15 @@ this error also occurs when you try to alter the column size with the below comm
 
 Alter SQL Query : ALTER TABLE employee ALTER COLUMN salary decimal(10,2)
 
-**Cause** :
+**Scenario 2**
+
+**Error Cause** :
 Here you can see we have values that exceeds the precision defined in the above alter command
 
 ![image](https://github.com/NeverGiveUp143/SQL/assets/112794374/650836ae-1500-4538-bc14-1004e2624f0f)
 
 **Solution** :
+
 1.you can use UPDATE statement in SQL query to update the column values 
 
 update SQL query : UPDATE employee SET salary = 30000 WHERE empid in (2,3);
