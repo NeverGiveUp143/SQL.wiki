@@ -69,3 +69,9 @@ Ex: select * into employee_copy from employee
 ![image](https://github.com/NeverGiveUp143/SQL/assets/112794374/52078b5f-5137-4fe6-bb2e-70c9bb5be46c)
 
 
+Command to fetch table schema info :
+
+SELECT COLUMN_NAME, DATA_TYPE, IS_NULLABLE, COLUMN_DEFAULT FROM INFORMATION_SCHEMA.COLUMNS WHERE TABLE_NAME = 'Employee'
+
+![image](https://github.com/user-attachments/assets/183813d5-2a2c-4334-b45e-6067bf152348)
+
